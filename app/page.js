@@ -2,12 +2,24 @@ import ContactForm from "@/components/ContactForm";
 import Effects from "@/components/Effects";
 import Journey from "@/components/Journey";
 import Nav from "@/components/Nav";
+import LineArt from "@/components/LineArt";
+import Intro from "@/components/Intro";
+import Fx from "@/components/Fx";
 
 export default function Home() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
+      <Intro />
       <Nav />
+      {/* shared gradient for every line drawing */}
+      <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
+        <linearGradient id="ink" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#4fb8ff" />
+          <stop offset=".5" stopColor="#ff4fa3" />
+          <stop offset="1" stopColor="#ff8a2b" />
+        </linearGradient>
+      </svg>
 
       <main id="main">
         <section className="hero" id="home">
@@ -44,10 +56,16 @@ export default function Home() {
         </div>
 
         <section className="section" id="services">
+          <canvas className="net" aria-hidden="true"></canvas>
+          <LineArt name="megaphone" className="doodle left" />
+          <LineArt name="chart" className="doodle right" />
           <div className="wrap">
             <header className="head reveal">
               <p className="eyebrow">What we do</p>
               <h2>Everything your brand needs to grow online</h2>
+              <svg className="squiggle draw" viewBox="0 0 300 20" aria-hidden="true">
+                <path pathLength="1" d="M4 12C40 2 62 18 98 10s60-10 96 0 60 8 102-6" />
+              </svg>
             </header>
             <div className="cards">
               <article className="card reveal" data-tilt><canvas className="art" data-art="seo" aria-hidden="true"></canvas>
@@ -73,10 +91,15 @@ export default function Home() {
         </section>
 
         <section className="section" id="process">
+          <LineArt name="plane" className="doodle left" />
+          <LineArt name="bulb" className="doodle right" />
           <div className="wrap">
             <header className="head reveal">
               <p className="eyebrow">How we work</p>
               <h2>From first idea to <span className="grad">lift-off</span></h2>
+              <svg className="squiggle draw" viewBox="0 0 300 20" aria-hidden="true">
+                <path pathLength="1" d="M4 12C40 2 62 18 98 10s60-10 96 0 60 8 102-6" />
+              </svg>
             </header>
             <canvas className="art rocket" data-art="rocket" role="img" aria-label="3D rocket circled by rings of light"></canvas>
             <Journey />
@@ -88,20 +111,33 @@ export default function Home() {
             <header className="head reveal">
               <p className="eyebrow">Why Thinks Digital</p>
               <h2>Marketing you can actually follow</h2>
+              <svg className="squiggle draw" viewBox="0 0 300 20" aria-hidden="true">
+                <path pathLength="1" d="M4 12C40 2 62 18 98 10s60-10 96 0 60 8 102-6" />
+              </svg>
             </header>
             <div className="why">
-              <div className="reveal"><b>01</b><h3>Plain-language reports</h3><p>See what was spent, what it brought in and what happens next.</p></div>
-              <div className="reveal"><b>02</b><h3>One team, one plan</h3><p>Strategy, design and ads work together, so your message stays consistent.</p></div>
-              <div className="reveal"><b>03</b><h3>Your accounts stay yours</h3><p>You keep ownership of your ad accounts, pages and data.</p></div>
+              <div className="reveal"><LineArt name="chart" /><h3>Plain-language reports</h3><p>See what was spent, what it brought in and what happens next.</p></div>
+              <div className="reveal"><LineArt name="megaphone" /><h3>One team, one plan</h3><p>Strategy, design and ads work together, so your message stays consistent.</p></div>
+              <div className="reveal"><LineArt name="bulb" /><h3>Your accounts stay yours</h3><p>You keep ownership of your ad accounts, pages and data.</p></div>
             </div>
           </div>
         </section>
 
+        <section className="horizon" aria-label="Growth">
+          <canvas className="terrain" aria-hidden="true"></canvas>
+          <h2 className="reveal">Small ideas. <span className="grad">Big horizons.</span></h2>
+        </section>
+
         <section className="section" id="faq">
+          <canvas className="net" aria-hidden="true"></canvas>
+          <LineArt name="plane" className="doodle right" />
           <div className="wrap narrow">
             <header className="head reveal">
               <p className="eyebrow">FAQ</p>
               <h2>Common questions</h2>
+              <svg className="squiggle draw" viewBox="0 0 300 20" aria-hidden="true">
+                <path pathLength="1" d="M4 12C40 2 62 18 98 10s60-10 96 0 60 8 102-6" />
+              </svg>
             </header>
             <details className="reveal"><summary>How soon will I see results?</summary><p>Paid ads can bring traffic within days. SEO and content usually take a few months to build up.</p></details>
             <details className="reveal"><summary>What budget do I need?</summary><p>It depends on your market and goals. We suggest a starting budget after the discovery call.</p></details>
@@ -134,6 +170,7 @@ export default function Home() {
       </footer>
 
       <Effects />
+      <Fx />
     </>
   );
 }
