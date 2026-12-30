@@ -2,7 +2,7 @@
 
 Website for a digital marketing agency, built with Next.js (App Router) and Three.js.
 
-Branches: `web-1` light and simple, `web-2` (and `main`) dark line art, `web-3` colourful light with 3D illustrations.
+Branches: `web-1` light and simple, `web-2` dark line art, `web-3` (and `main`) colourful light with 3D illustrations.
 
 ## Run
 
