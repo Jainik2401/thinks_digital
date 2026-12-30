@@ -16,7 +16,7 @@ export default function Nav() {
   return (
     <header className={scrolled ? "nav scrolled" : "nav"}>
       <div className="wrap nav-row">
-        <a href="#home" className="brand"><img src="/logo.png" alt="Thinks Digital" /></a>
+        <a href="#home" className="brand"><img src="/logo-light.png" alt="Thinks Digital" /></a>
         <button className="burger" aria-label="Menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
           <span /><span /><span />
         </button>

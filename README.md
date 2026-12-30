@@ -2,6 +2,8 @@
 
 Website for a digital marketing agency, built with Next.js (App Router) and Three.js.
 
+This branch (`web-2`) is the dark line-art design. `web-1` is the light design.
+
 ## Run
 
 ```bash
@@ -18,7 +20,7 @@ npm start       # serve the production build
 | `app/` | Page, layout, styles and favicon |
 | `components/` | Navigation, contact form, browser effects |
 | `lib/scene.js` | 3D models and rendering |
-| `public/` | Logo |
+| `public/` | Logos |
 
 ## Before going live
 

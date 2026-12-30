@@ -17,7 +17,28 @@ export default function Effects() {
       }), { threshold: .12 });
       document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
     }
+    // cards lean towards the pointer, with a spotlight that follows it
+    const cleanups = [];
+    if (window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) {
+      document.querySelectorAll("[data-tilt]").forEach((card) => {
+        const move = (ev) => {
+          const r = card.getBoundingClientRect();
+          const x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+          card.style.setProperty("--mx", `${x * 100}%`);
+          card.style.setProperty("--my", `${y * 100}%`);
+          card.style.transform = `perspective(900px) rotateX(${(.5 - y) * 9}deg) rotateY(${(x - .5) * 9}deg) translateY(-6px)`;
+        };
+        const leave = () => (card.style.transform = "");
+        card.addEventListener("pointermove", move);
+        card.addEventListener("pointerleave", leave);
+        cleanups.push(() => {
+          card.removeEventListener("pointermove", move);
+          card.removeEventListener("pointerleave", leave);
+        });
+      });
+    }
     return () => {
+      cleanups.forEach((fn) => fn());
       dispose();
       io?.disconnect();
     };
