@@ -2,16 +2,19 @@
 
 Website for a digital marketing agency, built with Next.js (App Router) and Three.js.
 
-This branch (`web-2`) is the dark line-art design. `web-1` is the light design.
-
 ## Run
 
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm run build   # production build
-npm start       # serve the production build
+npm run build   # static site in out/
+npm start       # preview out/ locally (downloads the `serve` tool the first time)
 ```
+
+## Deploy
+
+Run `npm run build`, then upload the contents of `out/` to the root of any static web host.
+Opening `out/index.html` straight from disk will not work: the files must be served over HTTP.
 
 ## Structure
 
