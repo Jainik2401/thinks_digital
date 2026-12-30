@@ -16,11 +16,12 @@ export default function Nav() {
   return (
     <header className={scrolled ? "nav scrolled" : "nav"}>
       <div className="wrap nav-row">
-        <a href="#home" className="brand"><img src="/logo-light.png" alt="Thinks Digital" /></a>
+        <a href="#home" className="brand"><img src="/logo.png" alt="Thinks Digital" /></a>
         <button className="burger" aria-label="Menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
           <span /><span /><span />
         </button>
         <nav id="menu" className={open ? "open" : ""} onClick={(e) => e.target.closest("a") && setOpen(false)}>
+          <a href="#world">Explore</a>
           <a href="#services">Services</a>
           <a href="#process">Process</a>
           <a href="#why">Why us</a>

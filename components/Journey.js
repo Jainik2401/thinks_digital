@@ -53,9 +53,9 @@ export default function Journey() {
       <svg className="drawn" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true">
         <defs>
           <linearGradient id="trail" x1="0" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stopColor="#4fb8ff" />
-            <stop offset=".55" stopColor="#ff4fa3" />
-            <stop offset="1" stopColor="#ff8a2b" />
+            <stop offset="0" stopColor="#2f8cff" />
+            <stop offset=".55" stopColor="#ff4f8b" />
+            <stop offset="1" stopColor="#ff8a1f" />
           </linearGradient>
         </defs>
         <path d={PATH} />

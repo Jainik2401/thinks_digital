@@ -15,9 +15,9 @@ export default function Home() {
       {/* shared gradient for every line drawing */}
       <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
         <linearGradient id="ink" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#4fb8ff" />
-          <stop offset=".5" stopColor="#ff4fa3" />
-          <stop offset="1" stopColor="#ff8a2b" />
+          <stop offset="0" stopColor="#2f8cff" />
+          <stop offset=".5" stopColor="#ff4f8b" />
+          <stop offset="1" stopColor="#ff8a1f" />
         </linearGradient>
       </svg>
 
@@ -41,7 +41,7 @@ export default function Home() {
             </div>
             <div className="hero-art">
               <canvas id="hero3d" role="img" aria-label="3D illustration of a chat mascot linked by beams of light to a bulb, growth chart, target and megaphone inside a wireframe globe"></canvas>
-              <img className="fallback" src="/logo-light.png" alt="" />
+              <img className="fallback" src="/logo.png" alt="" />
             </div>
           </div>
         </section>
@@ -54,6 +54,19 @@ export default function Home() {
             <div className="track back"><span>SEO</span><span>Social Media</span><span>Google Ads</span><span>Content</span><span>Email</span><span>Branding</span><span>Web Design</span><span>Analytics</span><span>SEO</span><span>Social Media</span><span>Google Ads</span><span>Content</span><span>Email</span><span>Branding</span><span>Web Design</span><span>Analytics</span></div>
           </div>
         </div>
+
+        <section className="section" id="world">
+          <span className="blob b1" aria-hidden="true"></span>
+          <div className="wrap world">
+            <div className="reveal">
+              <p className="eyebrow">Your digital world</p>
+              <h2>One island. <span className="grad">Every channel.</span></h2>
+              <p className="lead">Website, search, social, ads and email work best when they are planned as one place your customers love to visit.</p>
+              <p className="hint">↔ Drag the island to spin it</p>
+            </div>
+            <canvas className="island" role="img" aria-label="3D floating island with buildings, trees, a billboard, a car, a rocket and clouds"></canvas>
+          </div>
+        </section>
 
         <section className="section" id="services">
           <canvas className="net" aria-hidden="true"></canvas>
@@ -90,6 +103,28 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section tint" id="funnel">
+          <span className="blob b2" aria-hidden="true"></span>
+          <div className="wrap world flip">
+            <canvas className="funnel" role="img" aria-label="3D marketing funnel with visitors spiralling down and coins coming out"></canvas>
+            <div>
+              <header className="head left reveal">
+                <p className="eyebrow">The growth funnel</p>
+                <h2>From stranger to <span className="grad">customer</span></h2>
+              </header>
+              <ul className="stages">
+                <li className="reveal"><h3>Awareness</h3><p>Social, content and ads introduce your brand to the right people.</p></li>
+                <li className="reveal"><h3>Interest</h3><p>Search pages, email and your website answer their questions.</p></li>
+                <li className="reveal"><h3>Action</h3><p>Clear offers and landing pages make the next step easy.</p></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div className="bigwords" aria-hidden="true">
+          <div className="track"><span>Imagine</span><span>Create</span><span>Launch</span><span>Grow</span><span>Imagine</span><span>Create</span><span>Launch</span><span>Grow</span><span>Imagine</span><span>Create</span><span>Launch</span><span>Grow</span><span>Imagine</span><span>Create</span><span>Launch</span><span>Grow</span></div>
+        </div>
+
         <section className="section" id="process">
           <LineArt name="plane" className="doodle left" />
           <LineArt name="bulb" className="doodle right" />
@@ -119,6 +154,21 @@ export default function Home() {
               <div className="reveal"><LineArt name="chart" /><h3>Plain-language reports</h3><p>See what was spent, what it brought in and what happens next.</p></div>
               <div className="reveal"><LineArt name="megaphone" /><h3>One team, one plan</h3><p>Strategy, design and ads work together, so your message stays consistent.</p></div>
               <div className="reveal"><LineArt name="bulb" /><h3>Your accounts stay yours</h3><p>You keep ownership of your ad accounts, pages and data.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="gallery">
+          <span className="blob b3" aria-hidden="true"></span>
+          <div className="wrap">
+            <header className="head reveal">
+              <p className="eyebrow">What we aim for</p>
+              <h2>Attract, deliver, <span className="grad">celebrate</span></h2>
+            </header>
+            <div className="trio">
+              <figure className="reveal" data-tilt><canvas className="art" data-art="magnet" aria-hidden="true"></canvas><figcaption><h3>Attract</h3><p>Pull the right audience towards you.</p></figcaption></figure>
+              <figure className="reveal" data-tilt><canvas className="art" data-art="plane" aria-hidden="true"></canvas><figcaption><h3>Deliver</h3><p>Send the right message at the right time.</p></figcaption></figure>
+              <figure className="reveal" data-tilt><canvas className="art" data-art="trophy" aria-hidden="true"></canvas><figcaption><h3>Celebrate</h3><p>Mark the goals you set and reach.</p></figcaption></figure>
             </div>
           </div>
         </section>
@@ -163,7 +213,7 @@ export default function Home() {
 
       <footer>
         <div className="wrap foot">
-          <span><img src="/logo-light.png" alt="Thinks Digital" /></span>
+          <span><img src="/logo.png" alt="Thinks Digital" /></span>
           <nav><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
           <p>&copy; {new Date().getFullYear()} Thinks Digital. All rights reserved.</p>
         </div>
